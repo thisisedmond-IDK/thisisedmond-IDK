@@ -1,4 +1,6 @@
-## Hi there 👋
+## the profile is in experimental state
+# doesn't that sound (read uctually) cool?
+### text
 
 <!--
 **thisisedmond-IDK/thisisedmond-IDK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +16,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+text with nothing in front of it
+- also text
+-- in lua this would be a comment, I think...
+<!-- a multi-line comment-->
