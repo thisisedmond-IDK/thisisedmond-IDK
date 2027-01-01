@@ -3,6 +3,8 @@
 ### even smaller title (htn)
 #### is this also smaller?
 ##### 5 hashtags 
+###### I can add as many as I want
+###### no it only goes up to 6
 <p>
   basic text (ltn)
 </p>
@@ -14,6 +16,9 @@
 </p>
 <p>
   <img src=svg/maintemplate.svg>
+</p>
+<p>
+  <img src=svg/maintemplate1.svg>
 </p>
 <!--  -->
 
