@@ -1,22 +1,20 @@
 ## the profile is in experimental state
 # doesn't that sound (read uctually) cool?
 ### text
-
-<!--
-**thisisedmond-IDK/thisisedmond-IDK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  you wouldn't guess but
+  github is uctually
+  a shit platform for code editing
+  its meant for code <md>sharing</md>
+</p>
+<p>
+  <img src=svg/maintemplate.svg>
+</p>
+<!-- **thisisedmond-IDK/thisisedmond-IDK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-text with nothing in front of it
-- also text
+- 🔭 I’m currently working on building a cool profile after gettin inspired by a cobra
+- also text (bulet points, cool)
 -- in lua this would be a comment, I think...
 <!-- a multi-line comment-->
